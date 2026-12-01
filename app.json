@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Expo server module repro",
+    "slug": "expo-server-module-repro",
+    "web": {
+      "output": "server"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}

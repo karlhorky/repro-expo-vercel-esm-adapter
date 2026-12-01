@@ -1,0 +1,10 @@
+{
+  "buildCommand": "pnpm export",
+  "outputDirectory": "dist/client",
+  "functions": {
+    "api/index.ts": {
+      "includeFiles": "dist/server/**"
+    }
+  },
+  "rewrites": [{ "source": "/hello", "destination": "/api/index" }]
+}
